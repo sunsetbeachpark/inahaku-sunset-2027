@@ -63,7 +63,7 @@ if ('IntersectionObserver' in window) {
 const journey = document.querySelector('.journey-section');
 const stops = [...document.querySelectorAll('[data-scene]')];
 const scenes = [...document.querySelectorAll('[data-scene-image]')];
-const sceneLabels = ['THE SHOW & YOUR NEXT ADVENTURE', 'CHASE THE GOLDEN HOUR', 'A FIRE, A MEAL, A GOOD EVENING', 'WANDER INTO THE NIGHT', 'WAKE UP BY THE SEA'];
+const sceneLabels = ['THE SHOW & YOUR NEXT ADVENTURE', 'CHASE THE GOLDEN HOUR', 'A FIRE, A MEAL, A GOOD EVENING', 'WANDER INTO THE NIGHT', 'A SOAK BY THE BAY', 'WAKE UP BY THE SEA'];
 let activeScene = -1;
 function setScene(index) {
   if (index === activeScene || !journey) return;
@@ -82,7 +82,7 @@ function setScene(index) {
   });
   const count = document.querySelector('[data-scene-count]');
   const label = document.querySelector('[data-scene-label]');
-  if (count) count.textContent = `0${index + 1} / 05`;
+  if (count) count.textContent = `0${index + 1} / ${String(stops.length).padStart(2, '0')}`;
   if (label) label.textContent = sceneLabels[index];
 }
 const header = document.getElementById('site-header');
