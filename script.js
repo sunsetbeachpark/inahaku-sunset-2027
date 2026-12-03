@@ -114,3 +114,13 @@ addEventListener('scroll', () => {
 }, { passive: true });
 addEventListener('resize', updateScrollState, { passive: true });
 updateScrollState();
+
+const offer = document.querySelector('.pair-offer');
+if (offer && 'IntersectionObserver' in window) {
+  const offerObserver = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    offer.classList.add('in-view');
+    offerObserver.disconnect();
+  }, { threshold: 0.12 });
+  offerObserver.observe(offer);
+}
