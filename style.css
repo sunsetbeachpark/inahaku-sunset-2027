@@ -3255,7 +3255,7 @@ dialog>.button {
   .spa-view img { aspect-ratio:2.1; height:auto; }
   .spa-view span { padding:22px 18px 54px; }
   .spa-view b { right:18px; bottom:16px; }
-  #journey-onsen .stop-mobile-image { aspect-ratio:1.7; }
+  #journey-onsen .stop-mobile-image { aspect-ratio:1.7; object-position:68% 64%; }
   .journey-jump { flex-wrap:wrap; }
 }
 @media (prefers-reduced-motion:no-preference) and (hover:hover) {
@@ -3305,7 +3305,8 @@ dialog>.button {
 .pair-price em { color:#ffb37c; font-style:normal; font-weight:800; font-size:22px; }
 .pair-price .button { width:min(310px,95%); margin:12px 0; }
 .next-bath { border-color:currentColor; margin-top:24px; }
-.next-bath img { width:30%; }
+.next-bath img { width:30%; object-position:68% 67%; }
+.scene-image[data-scene-image=onsen] { object-position:72% 60%; }
 .next-bath small { font-size:11px; }
 @media (max-width:850px) {
   .pair-offer { grid-template-columns:1fr; }
@@ -3328,5 +3329,5 @@ dialog>.button {
   .pair-offer.in-view .pair-total { animation:perk-arrive .6s .4s ease backwards; }
   .scene-image[data-scene-image=onsen].is-active { animation:bath-pan 9s ease-out both; }
   @keyframes perk-arrive { from { opacity:0; transform:translateY(16px); } }
-  @keyframes bath-pan { from { object-position:35% center; } to { object-position:55% center; } }
+  @keyframes bath-pan { from { object-position:62% 60%; } to { object-position:72% 60%; } }
 }
